@@ -1,5 +1,3 @@
-# Terms of use
-
 - These terms are binding and apply to any use of the services by you and anyone who you allow to access your data or our services. By using our services you and they irrevocably agree to these terms. If you do not like these terms or don't want to be bound, you can't use our services. If you do not comply with these terms, we reserve the right to terminate your service and therefore delete your data, if any.
 
 - We can change these terms at any time via our website. Your continued use means that you agree to the changed terms.
